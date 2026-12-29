@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | M.T.A.R Import &amp; Export Co.</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#15332d">
+  <link rel="canonical" href="https://www.egmtar.com/">
+  <link rel="icon" href="/images/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="/css/fonts.css">
+  <link rel="stylesheet" href="/css/styles.css">
+  <style>
+    html[lang="ar"] [data-lang="en"],
+    html:not([lang="ar"]) [data-lang="ar"] { display: none !important; }
+    .missing { min-height: 100vh; display: grid; place-items: center; padding: 32px 20px; }
+    .missing-card { max-width: 36rem; }
+    .missing-card h1 { margin: 8px 0 12px; }
+    .missing-card p { color: var(--muted); margin-bottom: 22px; }
+  </style>
+  <script>
+    (function () {
+      var lang = "en";
+      try {
+        var q = new URLSearchParams(location.search).get("lang");
+        var saved = localStorage.getItem("mtar-lang");
+        if (q === "ar" || q === "en") lang = q;
+        else if (saved === "ar" || saved === "en") lang = saved;
+        else if ((navigator.language || "").toLowerCase().indexOf("ar") === 0) lang = "ar";
+      } catch (e) {}
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    })();
+  </script>
+</head>
+<body>
+  <main class="missing">
+    <div class="missing-card">
+      <p class="eyebrow"><span data-lang="en">M.T.A.R</span><span data-lang="ar">MTAR</span></p>
+      <h1>
+        <span data-lang="en">This page is not here.</span>
+        <span data-lang="ar">هذه الصفحة غير موجودة.</span>
+      </h1>
+      <p>
+        <span data-lang="en">The address may be mistyped. The company site is on the home page.</span>
+        <span data-lang="ar">قد يكون العنوان غير صحيح. موقع الشركة موجود في الصفحة الرئيسية.</span>
+      </p>
+      <a class="btn btn-green" href="/">
+        <span data-lang="en">Back to the home page</span>
+        <span data-lang="ar">العودة إلى الصفحة الرئيسية</span>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
